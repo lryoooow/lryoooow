@@ -1,4 +1,4 @@
-# Hi, I'm Ruoyang Li (李若阳) 👋
+# Hi, I'm Jerry 👋
 
 **AI Agent / LLM Application Engineer (Python · TypeScript)**  
 📍 Hangzhou, China · 🏆 Official Contributor @ **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** (`84.5k+ ★`) · 📧 `708849579@qq.com`
