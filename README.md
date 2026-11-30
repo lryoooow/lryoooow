@@ -1,34 +1,51 @@
-# Hi, I'm lryoooow 👋
+# Hi, I'm Ruoyang Li (李若阳) 👋
 
-📍 China | 🛰️ Remote Sensing Engineer | 🤖 AI Agent Developer | 🧠 LLM Fine-tuning | 🚀 Building AI for Earth Observation
+**AI Agent / LLM Application Engineer (Python · TypeScript)**  
+📍 Hangzhou, China · 🏆 Official Contributor @ **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** (`84.5k+ ★`) · 📧 `708849579@qq.com`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![Remote Sensing](https://img.shields.io/badge/Remote%20Sensing-0B7285?style=flat&logo=satellite&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph%20%2F%20DeepAgents-1C3C3C?style=flat)
+![MCP](https://img.shields.io/badge/MCP-0F4C81?style=flat)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL%20%2F%20pgvector-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-> 让遥感影像听得懂人话~~~ Focusing on AI Agents, LLM Fine-tuning, and AI Applications for Remote Sensing.
+> Focusing on production-grade **AI Agent runtimes**, **multi-agent orchestration**, **MCP tooling**, **zero-hallucination verification**, and **cross-platform AI applications**.
 
 ---
 
-## 🔭 Current Projects
+## 🏆 Featured Open-Source Contribution
 
-- 🛰️ **[Agent-RS](https://github.com/lryoooow/Agent-RS)** — An LLM-powered platform for remote sensing image processing. Describe the task in natural language, and the agent does the rest.
-  - **Smart Workbench**: natural-language tasks, place-name search, map-based area selection, layer management and result download.
-  - **Satellite Imagery Center**: search Sentinel-2 / Landsat by region, date and cloud cover, with preview, download and import.
-  - **SAM3 Segmentation**: concept-prompted multi-target extraction with instance outlines, bounding boxes and statistics.
-  - **RS Toolbox**: quality checks, spectral indices, water / cloud-shadow masks, object detection, clipping and reprojection.
-  - **Knowledge & Report Center**: knowledge retrieval, knowledge-graph views and one-click Word report generation.
-  - **Orbit Awareness**: real-time satellite positions and orbits on a 3D globe.
-
-## 📚 What I'm Learning
-
-- **Advanced AI Agent Architectures**
-- **Multi-Agent Collaboration**
-- **Agents × Remote Sensing**
+### [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — Official Contributor (`84.5k+ ★`)
+3 core server-side PRs merged and shipped in **[v0.1.12](https://github.com/pingdotgg/t3code/releases/tag/v0.1.12)**:
+- **[#42114](https://github.com/pingdotgg/t3code/pull/42114)** — Enforced `/clear` context boundary isolation across fork handoffs, thread merge-back, and MCP app context.
+- **[#42069](https://github.com/pingdotgg/t3code/pull/42069)** — Fixed lifecycle ownership for remote delegated tasks on thread stop and server restart to prevent leaked tasks.
+- **[#42103](https://github.com/pingdotgg/t3code/pull/42103)** — Resolved Windows `EPERM`/`EACCES` contention in `serviceSelectionLock` for reliable cross-platform lock retry and lease reclamation.
 
 ---
 
-> *"The best way to predict the future is to invent it."* — Alan Kay 🚀
+## 🚀 Flagship Projects
+
+### 💻 [SmaltCode](https://github.com/lryoooow/SmaltCode) — Multi-Model AI Coding & Office Desktop Agent (`v0.0.9`)
+- **Custom Multi-Protocol Agent Kernel** (TypeScript / Python): Native OpenAI Responses & Anthropic Messages support with prefix caching, signed thinking-block replay, and disconnect guards.
+- **Parallel Execution & Security Sandbox**: Independent Git worktree parallel subagents with merge review, MCP tool discovery, per-session SSH/container permissions, path/shell security guardrails, and Windows / macOS installers.
+
+### 📈 [景渊 JingYuan](https://github.com/lryoooow/Financial-AI-Agent-Platform-) — Local-First A-Share AI Deep Research Workbench (`v0.1.1`)
+- **Decoupled Multi-Agent Architecture**: Anti-corruption layer isolating LangGraph / DeepAgents dependencies, delivering dual-stream Q&A and deep research reports across Desktop, self-hosted Web, and Docker.
+- **Financial-Grade Guardrails (`365` Automated Tests)**: Deterministic market/financial tools + `NumberEvidence` verification (period, unit, sign), character-level citation checks, and dual-track visible + CoT streaming compliance filtering.
+
+### 🛰️ [Agent-RS](https://github.com/lryoooow/Agent-RS) — Multimodal Remote Sensing AI Agent Platform (`4★ / 1 Fork`)
+- Natural-language Earth observation workbench supporting switchable **LangGraph / AutoGen** orchestration, visual ontology capability graphs, Docker MCP raster operators, SAM3 concept segmentation, 3D satellite orbit awareness, and one-click Word reporting.
+
+### 📚 [Lumen](https://github.com/lryoooow/Lumen-PDF-Reader) — Offline-First AI Academic PDF Reader (`v0.0.8`)
+- Distraction-free academic reading and note-taking workbench featuring inline citation previews, formula-to-LaTeX extraction, jump-back AI Q&A, Zotero integration, and Windows / macOS installers.
+
+---
+
+## 📫 Connect
+
+- **GitHub**: [github.com/lryoooow](https://github.com/lryoooow)
+- **Email**: `708849579@qq.com`
+- **Focus**: AI Agent Runtime · Multi-Agent Systems · MCP · RAG & Evaluation · Full-Stack AI Products
